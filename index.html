@@ -12,7 +12,7 @@
     <!-- <a href="https://iconscout.com/icons/cv" class="text-underline font-size-sm" target="_blank">Cv</a> by <a href="https://iconscout.com/contributors/kiran-shastry" class="text-underline font-size-sm" target="_blank">Kiran Shastry</a> -->
     <!-- <a href="https://iconscout.com/icons/resume" class="text-underline font-size-sm" target="_blank">resume</a> by <a href="https://iconscout.com/contributors/iconmarketpk" class="text-underline font-size-sm" target="_blank">IconMarket</a> -->
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Shakir Ahmed (Ravenwit)</title>
 
     <!-- SEO Meta Tags -->
@@ -41,19 +41,6 @@
     <link rel="canonical" href="https://ravenwit.github.io/" />
 
     <!-- Resource Hints: Preload critical CSS -->
-    <script>
-        // Mobile fallback mechanism: redirect to previous portfolio on small screens dynamically
-        function checkMobileFallback() {
-            if (window.innerWidth <= 768 && !window.location.pathname.startsWith('/mobile/')) {
-                window.location.replace('/mobile/index.html');
-            }
-        }
-
-        // Check on load
-        checkMobileFallback();
-        // Check on resize
-        window.addEventListener('resize', checkMobileFallback);
-    </script>
     <!-- Jersey 10 Charted Google Font for industrial aesthetic -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -67,9 +54,9 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=Micro+5+Charted&family=Sixtyfour&display=swap"
         rel="stylesheet">
-    <!-- Fonts for the Research Phase Dimension -->
+    <!-- Fonts for the Research Phase Dimension and Mobile Qucontext Aesthetic -->
     <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
         rel="stylesheet">
 
     <script>
@@ -86,8 +73,8 @@
     <!-- Orbitron and Space Grotesk Fonts for sleek futuristic titles -->
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-  <script type="module" crossorigin src="/assets/index-aYXm0aOW.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-D5r4DAGR.css">
+  <script type="module" crossorigin src="/assets/index-CyyO5HWM.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C-U7iwBK.css">
 </head>
 
 <body>
@@ -421,9 +408,9 @@
                     </div>
                 </div>
                 <div class="playground-filter-bar">
-                    <button class="playground-filter-btn active" data-category="ALL">ALL (14)</button>
-                    <button class="playground-filter-btn" data-category="QUANTUM & QFT">QUANTUM & QFT (4)</button>
-                    <button class="playground-filter-btn" data-category="TOPOLOGY">TOPOLOGY (4)</button>
+                    <button class="playground-filter-btn active" data-category="ALL">ALL (16)</button>
+                    <button class="playground-filter-btn" data-category="QUANTUM & QFT">QUANTUM & QFT (5)</button>
+                    <button class="playground-filter-btn" data-category="TOPOLOGY">TOPOLOGY (5)</button>
                     <button class="playground-filter-btn" data-category="COMPLEX ANALYSIS">COMPLEX ANALYSIS (3)</button>
                     <button class="playground-filter-btn" data-category="FLOW & HARMONICS">FLOW & HARMONICS (3)</button>
                 </div>
@@ -441,6 +428,10 @@
                     <span id="playground-modal-title" class="modal-sim-title">Simulation Runtime</span>
                 </div>
                 <div class="modal-actions">
+                    <button id="playground-modal-newtab" class="modal-btn" title="Open simulation in new tab">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        <span>NEW TAB</span>
+                    </button>
                     <button id="playground-modal-reload" class="modal-btn" title="Reload simulation">
                         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
                         <span>RELOAD</span>
@@ -526,6 +517,10 @@
             </div>
         </div>
     </div>
+
+    <!-- MOBILE CYBERDECK HUD CONTAINERS -->
+    <div id="chrono-dial-console" class="chrono-dial-console" style="display:none;" aria-label="Relativistic Chrono-Dial"></div>
+    <div id="mobile-drawer-root" class="mobile-drawer-root" style="display:none;" aria-label="Mobile Tactical Drawer"></div>
 
 </body>
 
